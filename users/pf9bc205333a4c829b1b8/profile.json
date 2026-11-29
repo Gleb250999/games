@@ -1,9 +1,12 @@
 {
   "name": "alex37",
+  "fname": "",
   "ids": [],
   "auth": {
     "salt": "1NcAP3VsxYdttFQkAuMtIQ==",
     "iter": 150000,
     "hash": "PqU2IrDtQIfXDNu3gNf56YGnZZQyZJkQ9E3xuuhag6E="
-  }
+  },
+  "flare": "5cffa883-82d8-4430-873a-265adf13c31c",
+  "flareLogin": "alex37"
 }
