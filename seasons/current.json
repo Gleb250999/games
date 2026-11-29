@@ -1,0 +1,77 @@
+{
+ "id": "smx1sun0o",
+ "title": {
+  "ru": "Зимняя сказка",
+  "en": "Winter Tale",
+  "uk": "Зимова казка"
+ },
+ "start": 1795954080000,
+ "end": 1798754340000,
+ "published": 1795954361180,
+ "theme": {
+  "colors": [
+   "#0b1d16",
+   "#0d1b2a",
+   "#1b0d1e"
+  ],
+  "img": "seasons/img/smx1sun0o_theme.jpg",
+  "v": "1795954352136"
+ },
+ "offers": [
+  {
+   "id": "o1",
+   "n": {
+    "ru": "Набор «Новогодняя ёлка»",
+    "en": "Christmas Tree Set",
+    "uk": "Набір «Новорічна ялинка»"
+   },
+   "items": [
+    "sz_tztqvs0qkf",
+    "sz_f7ktbsqih1",
+    "sz_kferfd7uq8"
+   ],
+   "price": 85
+  },
+  {
+   "id": "o2",
+   "n": {
+    "ru": "Набор «Сладкий праздник»",
+    "en": "Sweet Treats Bundle",
+    "uk": "Набір «Солодке свято»"
+   },
+   "items": [
+    "sz_o5qma0xbov",
+    "sz_2266o7ofg1",
+    "sz_uia4hnb4e6"
+   ],
+   "price": 44
+  },
+  {
+   "id": "o3",
+   "n": {
+    "ru": "Набор «Морозная ночь»",
+    "en": "Frosty Night Set",
+    "uk": "Набір «Морозна ніч»"
+   },
+   "items": [
+    "sz_h1vnf5wn3y",
+    "sz_kus4novvux",
+    "sz_zkjk6ne67q"
+   ],
+   "price": 59
+  },
+  {
+   "id": "o4",
+   "n": {
+    "ru": "Набор «Уютное сияние»",
+    "en": "Cozy Radiance Set",
+    "uk": "Набір «Затишне сяйво»"
+   },
+   "items": [
+    "sz_hzsbnk1tjn",
+    "sz_t7dse06vdb"
+   ],
+   "price": 64
+  }
+ ]
+}
