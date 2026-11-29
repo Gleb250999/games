@@ -1,9 +1,12 @@
 {
   "name": "irina",
+  "fname": "",
   "ids": [],
   "auth": {
     "salt": "VYAk9APRSHQBWFiumLdG+A==",
     "iter": 150000,
     "hash": "S9eequ0z+UTtlIavV/Ln83t/xIAu6vFzF47tCphmcEo="
-  }
+  },
+  "flare": "aac694e0-975c-4407-8f10-9da719b10ee3",
+  "flareLogin": "irina"
 }
