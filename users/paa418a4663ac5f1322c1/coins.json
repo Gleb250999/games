@@ -2,7 +2,7 @@
   "coins": 36,
   "videosTowardNextCoin": 6,
   "videosPerCoin": 20,
-  "interestFraction": 0.067,
+  "interestFraction": 0.0709,
   "name": "Memes",
-  "updatedAt": "2026-12-02T08:53:42.682Z"
+  "updatedAt": "2026-12-02T08:54:12.632Z"
 }
