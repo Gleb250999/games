@@ -1,8 +1,8 @@
 {
-  "coins": 71,
-  "videosTowardNextCoin": 3,
+  "coins": 78,
+  "videosTowardNextCoin": 8,
   "videosPerCoin": 20,
-  "interestFraction": 0.9889,
+  "interestFraction": 0.3911,
   "name": "Gleb",
-  "updatedAt": "2026-12-02T16:28:01.827Z"
+  "updatedAt": "2026-12-03T05:54:53.203Z"
 }
