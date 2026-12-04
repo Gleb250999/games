@@ -1,5 +1,5 @@
 {
-  "name": "Gleb",
+  "name": "Glib Krasutsckiy",
   "fname": "Глеб",
   "ids": [],
   "auth": {
@@ -8,10 +8,5 @@
     "hash": "GHf9fydy9JWTp3gCjVC4t7167AqRaByjr5JrxbtJwdk="
   },
   "flare": "f92348f3-3c19-4f82-a2b5-e19aae5c8d66",
-  "flareLogin": "gleb",
-  "free_coin_claimed": true,
-  "free_gift_coins": 20,
-  "free_coin_claimed_at": "2026-11-29T18:35:59.080929+00:00",
-  "free_gift_balance_before": 32,
-  "free_gift_balance_after": 52
+  "flareLogin": "gleb"
 }
