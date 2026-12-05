@@ -1,8 +1,8 @@
 {
   "coins": 1,
-  "videosTowardNextCoin": 2,
+  "videosTowardNextCoin": 3,
   "videosPerCoin": 20,
   "interestFraction": 0,
   "name": "ttt",
-  "updatedAt": "2026-12-05T11:24:05.643Z"
+  "updatedAt": "2026-12-05T11:24:08.511Z"
 }
