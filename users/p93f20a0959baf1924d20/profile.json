@@ -1,0 +1,9 @@
+{
+  "name": "admin",
+  "ids": [],
+  "auth": {
+    "salt": "e5XxeLMmXEC0XhE+UyDzOA==",
+    "iter": 150000,
+    "hash": "A+ViLBru5hK8cM8WzKfBQqpt4nEoy3XyRfVQm5L8s9o="
+  }
+}
