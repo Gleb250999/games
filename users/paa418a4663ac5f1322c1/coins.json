@@ -1,8 +1,8 @@
 {
-  "coins": 145,
+  "coins": 146,
   "videosTowardNextCoin": 11,
   "videosPerCoin": 20,
-  "interestFraction": 0.7153,
+  "interestFraction": 0.3939,
   "name": "Memes",
-  "updatedAt": "2026-12-14T08:00:07.345Z"
+  "updatedAt": "2026-12-14T08:51:17.638Z"
 }
