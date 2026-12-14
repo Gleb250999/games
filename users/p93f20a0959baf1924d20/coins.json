@@ -2,7 +2,7 @@
   "coins": 2,
   "videosTowardNextCoin": 1,
   "videosPerCoin": 20,
-  "interestFraction": 0.0129,
+  "interestFraction": 0.062,
   "name": "admin",
-  "updatedAt": "2026-12-14T10:32:04.785Z"
+  "updatedAt": "2026-12-14T13:35:49.720Z"
 }
