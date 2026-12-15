@@ -1,8 +1,8 @@
 {
-  "coins": 470,
+  "coins": 464,
   "videosTowardNextCoin": 9,
   "videosPerCoin": 20,
-  "interestFraction": 0.2259,
+  "interestFraction": 0.243,
   "name": "Glib Krasutsckiy",
-  "updatedAt": "2026-12-15T15:03:02.987Z"
+  "updatedAt": "2026-12-15T15:03:07.245Z"
 }
