@@ -1,0 +1,9 @@
+{
+  "name": "irinu",
+  "ids": [],
+  "auth": {
+    "salt": "kv1S8LjvVrH0P+z20+ksSw==",
+    "iter": 150000,
+    "hash": "Ojb4ifVwvO2rcuCGIxnjabQyxkFFLxFY+fvqSVHtIis="
+  }
+}
