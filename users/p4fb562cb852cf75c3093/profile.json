@@ -1,0 +1,9 @@
+{
+  "name": "666ura1",
+  "ids": [],
+  "auth": {
+    "salt": "VYOpWaszgXbeHAVKAMb1lQ==",
+    "iter": 150000,
+    "hash": "78pOx2a7LygWYJqNolCpdJWytubzABlnm4DdkfwrOYU="
+  }
+}
