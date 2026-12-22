@@ -1,8 +1,8 @@
 {
-  "coins": 1039,
-  "videosTowardNextCoin": 13,
+  "coins": 1121,
+  "videosTowardNextCoin": 6,
   "videosPerCoin": 20,
-  "interestFraction": 0.0823,
+  "interestFraction": 0.5895,
   "name": "Гліб Красуцький",
-  "updatedAt": "2026-12-19T05:51:14.449Z"
+  "updatedAt": "2026-12-22T11:09:55.145Z"
 }
